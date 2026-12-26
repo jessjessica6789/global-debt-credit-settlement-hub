@@ -1,0 +1,9 @@
+# Debt Settlement Hub
+
+> Estimates for debt settlement, EMI and credit recovery by city. Not legal or financial advice; settlement is not guaranteed and can lower credit scores.
+
+## Key pages
+- [Home](https://global-debt-credit-settlement-hub.onrender.com/)
+- [All guides](https://global-debt-credit-settlement-hub.onrender.com/all-guides/page-1.html)
+- [Sitemap](https://global-debt-credit-settlement-hub.onrender.com/sitemap_index.xml)
+- [Feed](https://global-debt-credit-settlement-hub.onrender.com/feed.xml)

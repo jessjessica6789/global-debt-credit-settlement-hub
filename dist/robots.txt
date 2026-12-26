@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://global-debt-credit-settlement-hub.onrender.com/sitemap_index.xml
+Sitemap: https://global-debt-credit-settlement-hub.onrender.com/feed.xml
